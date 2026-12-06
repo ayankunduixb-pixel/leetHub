@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0061-rotate-list](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0061-rotate-list) |
 | [0092-reverse-linked-list-ii](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0092-reverse-linked-list-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0138-copy-list-with-random-pointer) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0061-rotate-list](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0061-rotate-list) |
 | [0344-reverse-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
