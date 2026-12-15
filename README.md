@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2315-count-asterisks](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2315-count-asterisks) |
 | [2409-count-days-spent-together](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2409-count-days-spent-together) |
 | [2418-sort-the-people](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2418-sort-the-people) |
 | [3498-reverse-degree-of-a-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/3498-reverse-degree-of-a-string) |
