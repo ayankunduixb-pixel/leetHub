@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1582-special-positions-in-a-binary-matrix](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1748-sum-of-unique-elements](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1748-sum-of-unique-elements) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2295-replace-elements-in-an-array) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0525-contiguous-array) |
 | [1748-sum-of-unique-elements](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1748-sum-of-unique-elements) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2206-divide-array-into-equal-pairs](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2295-replace-elements-in-an-array) |
 | [2418-sort-the-people](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2418-sort-the-people) |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0414-third-maximum-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2418-sort-the-people](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2418-sort-the-people) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -234,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0054-spiral-matrix) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/3360-stone-removal-game) |
