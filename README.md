@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2206-divide-array-into-equal-pairs](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2206-divide-array-into-equal-pairs) |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2295-replace-elements-in-an-array) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2278-percentage-of-letter-in-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2278-percentage-of-letter-in-string) |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2299-strong-password-checker-ii](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2299-strong-password-checker-ii) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2315-count-asterisks](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2315-count-asterisks) |
@@ -464,6 +466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0383-ransom-note) |
 | [1748-sum-of-unique-elements](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1748-sum-of-unique-elements) |
 | [2206-divide-array-into-equal-pairs](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2206-divide-array-into-equal-pairs) |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2287-rearrange-characters-to-make-target-string) |
 ## Sliding Window
 |  |
 | ------- |
