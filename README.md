@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1748-sum-of-unique-elements) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2206-divide-array-into-equal-pairs](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2206-divide-array-into-equal-pairs) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-reverse-prefix-of-word](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2000-reverse-prefix-of-word) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
