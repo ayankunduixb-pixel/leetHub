@@ -2,12 +2,10 @@ class Solution {
 public:
     int distributeCandies(vector<int>& candyType) {
         int n = candyType.size();
-        unordered_map<int,int> mpp;
+        unordered_set<int> st;
         for(int i = 0;i<n;i++){
-            mpp[candyType[i]]++;
+            st.insert(candyType[i]);
         }
-        int CandyQuantity = n / 2;
-        int ans = min(CandyQuantity,(int)mpp.size());
-        return ans;
+        return min(candyType.size() / 2, st.size());
     }
 };
