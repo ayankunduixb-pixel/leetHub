@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1360-number-of-days-between-two-dates](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1360-number-of-days-between-two-dates) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1401-circle-and-rectangle-overlapping) |
+| [1486-xor-operation-in-an-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1486-xor-operation-in-an-array) |
 | [1492-the-kth-factor-of-n](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1492-the-kth-factor-of-n) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
@@ -412,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0090-subsets-ii) |
 | [0190-reverse-bits](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0268-missing-number) |
+| [1486-xor-operation-in-an-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1486-xor-operation-in-an-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/3644-maximum-k-to-sort-a-permutation) |
