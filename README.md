@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0383-ransom-note) |
+| [0424-longest-repeating-character-replacement](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0525-contiguous-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0525-contiguous-array) |
 | [0575-distribute-candies](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0575-distribute-candies) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0392-is-subsequence) |
+| [0424-longest-repeating-character-replacement](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0520-detect-capital](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0520-detect-capital) |
 | [0678-valid-parenthesis-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0856-score-of-parentheses) |
@@ -525,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0209-minimum-size-subarray-sum) |
+| [0424-longest-repeating-character-replacement](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
