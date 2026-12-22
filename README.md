@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1401-circle-and-rectangle-overlapping](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1486-xor-operation-in-an-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1486-xor-operation-in-an-array) |
 | [1492-the-kth-factor-of-n](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1492-the-kth-factor-of-n) |
+| [1518-water-bottles](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1518-water-bottles) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2169-count-operations-to-obtain-zero](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2169-count-operations-to-obtain-zero) |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0054-spiral-matrix) |
+| [1518-water-bottles](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1518-water-bottles) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2169-count-operations-to-obtain-zero](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2169-count-operations-to-obtain-zero) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
