@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0424-longest-repeating-character-replacement) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0525-contiguous-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0525-contiguous-array) |
 | [0575-distribute-candies](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0575-distribute-candies) |
@@ -226,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0424-longest-repeating-character-replacement) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0520-detect-capital](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0520-detect-capital) |
 | [0678-valid-parenthesis-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0856-score-of-parentheses) |
@@ -543,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0424-longest-repeating-character-replacement) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0904-fruit-into-baskets](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0992-subarrays-with-k-different-integers) |
