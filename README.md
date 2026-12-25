@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0128-longest-consecutive-sequence) |
 | [0209-minimum-size-subarray-sum](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0209-minimum-size-subarray-sum) |
+| [0217-contains-duplicate](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0414-third-maximum-number) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0138-copy-list-with-random-pointer) |
+| [0217-contains-duplicate](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0383-ransom-note) |
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0056-merge-intervals) |
+| [0217-contains-duplicate](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0414-third-maximum-number) |
