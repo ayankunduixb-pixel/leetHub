@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2399-check-distances-between-same-letters](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2399-check-distances-between-same-letters) |
 | [2404-most-frequent-even-element](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2404-most-frequent-even-element) |
 | [2418-sort-the-people](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2418-sort-the-people) |
+| [2444-count-subarrays-with-fixed-bounds](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -567,6 +568,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2444-count-subarrays-with-fixed-bounds](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Prefix Sum
@@ -609,4 +611,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0319-bulb-switcher) |
+## Queue
+|  |
+| ------- |
+| [2444-count-subarrays-with-fixed-bounds](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2444-count-subarrays-with-fixed-bounds) |
+## Monotonic Queue
+|  |
+| ------- |
+| [2444-count-subarrays-with-fixed-bounds](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2444-count-subarrays-with-fixed-bounds) |
 <!---LeetCode Topics End-->
