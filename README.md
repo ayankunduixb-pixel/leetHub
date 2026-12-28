@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3988-create-grid-with-exactly-k-paths-i](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/3988-create-grid-with-exactly-k-paths-i) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Hash Table
@@ -587,6 +588,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1480-running-sum-of-1d-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Quicksort
 |  |
 | ------- |
