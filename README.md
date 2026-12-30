@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0525-contiguous-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0525-contiguous-array) |
 | [0575-distribute-candies](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0575-distribute-candies) |
+| [0645-set-mismatch](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0645-set-mismatch) |
 | [0904-fruit-into-baskets](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0992-subarrays-with-k-different-integers) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0525-contiguous-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0525-contiguous-array) |
 | [0575-distribute-candies](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0575-distribute-candies) |
+| [0645-set-mismatch](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0645-set-mismatch) |
 | [0904-fruit-into-baskets](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0992-subarrays-with-k-different-integers) |
@@ -323,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0414-third-maximum-number) |
+| [0645-set-mismatch](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0645-set-mismatch) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -464,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0090-subsets-ii) |
 | [0190-reverse-bits](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0645-set-mismatch) |
 | [0672-bulb-switcher-ii](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0672-bulb-switcher-ii) |
 | [1486-xor-operation-in-an-array](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1486-xor-operation-in-an-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2206-divide-array-into-equal-pairs) |
