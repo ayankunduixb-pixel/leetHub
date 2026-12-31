@@ -645,4 +645,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/2444-count-subarrays-with-fixed-bounds) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
