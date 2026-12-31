@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0645-set-mismatch) |
 | [0804-unique-morse-code-words](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0804-unique-morse-code-words) |
 | [0819-most-common-word](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0819-most-common-word) |
+| [0860-lemonade-change](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0992-subarrays-with-k-different-integers) |
@@ -417,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0678-valid-parenthesis-string) |
+| [0860-lemonade-change](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ayankunduixb-pixel/leethub-Questions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
